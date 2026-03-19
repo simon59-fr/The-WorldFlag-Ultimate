@@ -1,0 +1,94 @@
+{
+  "US": {
+    "en": [
+      "usa",
+      "u.s.a",
+      "united states",
+      "united states of america",
+      "us"
+    ],
+    "fr": [
+      "usa",
+      "etats unis",
+      "états unis",
+      "états-unis",
+      "etats-unis",
+      "us"
+    ],
+    "de": [
+      "usa",
+      "vereinigte staaten",
+      "vereinigte staaten von amerika",
+      "us"
+    ]
+  },
+  "GB": {
+    "en": [
+      "uk",
+      "u.k",
+      "great britain",
+      "britain",
+      "united kingdom"
+    ],
+    "fr": [
+      "royaume-uni",
+      "royaume uni",
+      "grande-bretagne"
+    ],
+    "de": [
+      "vereinigtes königreich",
+      "grossbritannien",
+      "großbritannien",
+      "uk"
+    ]
+  },
+  "AE": {
+    "en": [
+      "uae",
+      "u.a.e",
+      "united arab emirates"
+    ],
+    "fr": [
+      "eau",
+      "émirats arabes unis",
+      "emirats arabes unis"
+    ],
+    "de": [
+      "vae",
+      "vereinigte arabische emirate"
+    ]
+  },
+  "CH": {
+    "en": [
+      "switzerland",
+      "ch",
+      "swiss"
+    ],
+    "fr": [
+      "suisse",
+      "ch"
+    ],
+    "de": [
+      "schweiz",
+      "ch"
+    ]
+  },
+  "VA": {
+    "en": [
+      "vatican",
+      "holy see",
+      "vatican city"
+    ],
+    "fr": [
+      "vatican",
+      "saint-siege",
+      "saint-siège",
+      "cite du vatican",
+      "cité du vatican"
+    ],
+    "de": [
+      "vatikan",
+      "heiliger stuhl"
+    ]
+  }
+}
